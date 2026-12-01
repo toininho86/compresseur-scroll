@@ -457,7 +457,6 @@ footer .wrap{display:grid;gap:12px}
       <a href="#electro"><b>10</b><span data-l="fr">Électroaimant</span><span data-l="en">Electromagnet</span></a>
       <a href="#fiche"><b>11</b><span data-l="fr">Fiche technique</span><span data-l="en">Data sheet</span></a>
       <a href="#video"><b>12</b><span data-l="fr">Vidéo</span><span data-l="en">Video</span></a>
-      <a href="#quiz"><b>13</b>Quiz</a>
     </nav>
     <div class="lang" role="group" aria-label="Langue / Language">
       <button type="button" id="btnFr" data-set-lang="fr" aria-pressed="true">FR</button>
@@ -520,7 +519,6 @@ footer .wrap{display:grid;gap:12px}
     <div class="stack">
       <p><span data-l="fr">Le compresseur est le cœur de la boucle de climatisation. Il aspire le fluide frigorigène gazeux, froid et à basse pression, sortant de l’évaporateur, et le refoule chaud et à haute pression vers le condenseur.</span><span data-l="en">The compressor is the heart of the air-conditioning loop. It draws in cold, low-pressure refrigerant gas from the evaporator and pushes it out hot and at high pressure toward the condenser.</span></p>
       <p><span data-l="fr">Cette différence de pression permet au fluide de céder sa chaleur à l’air extérieur dans le condenseur, puis, après le détendeur, de prendre la chaleur de l’air de l’habitacle dans l’évaporateur.</span><span data-l="en">This pressure difference lets the refrigerant give off heat to the outside air in the condenser, then, after the expansion valve, absorb heat from the cabin air in the evaporator.</span></p>
-      <p class="note"><span data-l="fr">On l’appelle aussi compresseur à spirales, pompe scroll ou pompe à vide scroll. On le préfère aux compresseurs rotatifs ou alternatifs (à pistons) dans la climatisation des maisons et des voitures.</span><span data-l="en">It is also called a spiral compressor, scroll pump or scroll vacuum pump. It is preferred to rotary or reciprocating (piston) compressors in home and car air conditioning.</span></p>
     </div>
     <div class="stack">
       <figure class="card">
@@ -618,11 +616,6 @@ footer .wrap{display:grid;gap:12px}
       <p style="font-size:.9rem;color:var(--muted)"><span data-l="fr">Les spirales sont des développantes de cercle : l’écart entre deux spires est constant. Le rayon d’orbite vaut le demi-pas moins l’épaisseur de paroi, ce qui garde les spirales en contact. Les poches de l’animation sont calculées à chaque image.</span><span data-l="en">The spirals are involutes of a circle, so the gap between turns is constant. The orbit radius equals half the pitch minus the wall thickness, which keeps the spirals in contact. The pockets in the animation are computed every frame.</span></p>
     </div>
   </div>
-  <div class="adv">
-    <div class="card"><h3><span style="color:var(--lp)">≋</span><span data-l="fr">Compression continue</span><span data-l="en">Continuous compression</span></h3><p><span data-l="fr">Plusieurs poches sont comprimées en même temps : le débit est régulier, sans pulsations comme avec un piston.</span><span data-l="en">Several pockets are compressed at once, so flow is smooth, without the pulses of a piston.</span></p></div>
-    <div class="card"><h3><span style="color:var(--mid)">◌</span><span data-l="fr">Moins de bruit</span><span data-l="en">Lower noise levels</span></h3><p><span data-l="fr">Peu de pièces en mouvement et un couple régulier : moins de vibrations, fonctionnement plus silencieux.</span><span data-l="en">Few moving parts and steady torque mean less vibration and quieter operation.</span></p></div>
-    <div class="card"><h3><span style="color:var(--hp)">↗</span><span data-l="fr">Meilleur rendement</span><span data-l="en">Increased efficiency</span></h3><p><span data-l="fr">Pas de clapet d’aspiration ni d’espace mort : la compression régulière limite les pertes d’énergie.</span><span data-l="en">No suction valve and no dead volume: the steady compression minimises energy losses.</span></p></div>
-  </div>
 </div></section>
 
 <!-- 04 -->
@@ -682,14 +675,7 @@ footer .wrap{display:grid;gap:12px}
     <div class="figscroll"><svg id="phSvg" viewBox="0 0 820 470" role="img" aria-label="Diagramme de Mollier du R134a"></svg></div>
     <figcaption><span data-l="fr">Cycle frigorifique tracé sur le diagramme pression – enthalpie du R134a. Il se met à jour avec les températures et le rendement choisis ci-dessus : 1→2 compression, 2→3 condensation, 3→4 détente isenthalpique, 4→1 évaporation. La courbe en pointillés 1→2s est la compression isentropique idéale.</span><span data-l="en">Refrigeration cycle plotted on the R134a pressure–enthalpy chart. It updates with the temperatures and efficiency chosen above: 1→2 compression, 2→3 condensation, 3→4 isenthalpic expansion, 4→1 evaporation. The dotted line 1→2s is the ideal isentropic compression.</span></figcaption>
   </figure>
-  <div class="cols" style="margin-top:28px">
-    <figure class="card"><svg id="torqueChart" class="chart" viewBox="0 0 520 240" role="img" aria-label="Couple sur l’arbre sur deux tours"></svg>
-      <figcaption><span data-l="fr">Couple sur l’arbre sur deux tours, rapporté au couple moyen : compresseur scroll (orange) et compresseur à un piston (gris).</span><span data-l="en">Shaft torque over two revolutions, relative to mean torque: scroll compressor (orange) and single-piston compressor (grey).</span></figcaption></figure>
-    <div class="stack">
-      <p><span data-l="fr">Avec un piston, tout le travail se fait sur un demi-tour : le couple monte à plus de trois fois sa valeur moyenne, ce qui secoue la courroie et le moteur. Dans le scroll, plusieurs poches sont comprimées en même temps et le couple reste presque constant. C’est l’explication mécanique du « moins de vibrations, moins de bruit ».</span><span data-l="en">With a piston, all the work is done over half a turn: torque peaks at more than three times its mean, which shakes the belt and the engine. In a scroll, several pockets are compressed at once and the torque stays almost constant. This is the mechanical reason for “less vibration, less noise”.</span></p>
-      <div class="note"><b><span data-l="fr">Hypothèses de calcul</span><span data-l="en">Calculation assumptions</span></b><br><span data-l="fr">Propriétés du R134a à saturation (tables ASHRAE) ; vapeur saturée à l’aspiration, liquide saturé en sortie de condenseur ; compression polytropique k = 1,1 ; rendement volumétrique η<sub>v</sub> = 0,94 − 90/n ; géométrie du modèle 3D (simplifiée). Ordres de grandeur à confronter aux mesures.</span><span data-l="en">R134a saturation properties (ASHRAE tables); saturated vapour at suction, saturated liquid leaving the condenser; polytropic compression k = 1.1; volumetric efficiency η<sub>v</sub> = 0.94 − 90/n; 3D model geometry (simplified). Orders of magnitude to check against measurements.</span></div>
-    </div>
-  </div>
+  <div class="note" style="margin-top:28px"><b><span data-l="fr">Hypothèses de calcul</span><span data-l="en">Calculation assumptions</span></b><br><span data-l="fr">Propriétés du R134a à saturation (tables ASHRAE) ; vapeur saturée à l’aspiration, liquide saturé en sortie de condenseur ; compression polytropique k = 1,1 ; rendement volumétrique η<sub>v</sub> = 0,94 − 90/n ; géométrie du modèle 3D (simplifiée). Ordres de grandeur à confronter aux mesures.</span><span data-l="en">R134a saturation properties (ASHRAE tables); saturated vapour at suction, saturated liquid leaving the condenser; polytropic compression k = 1.1; volumetric efficiency η<sub>v</sub> = 0.94 − 90/n; 3D model geometry (simplified). Orders of magnitude to check against measurements.</span></div>
 </div></section>
 
 <section class="s" id="eclate"><div class="wrap">
@@ -716,7 +702,6 @@ footer .wrap{display:grid;gap:12px}
       <div class="plist" id="vList"></div>
     </aside>
   </div>
-  <p style="margin-top:14px;font-size:.86rem;color:var(--muted)"><span data-l="fr">Raccourcis :</span><span data-l="en">Shortcuts:</span> <span class="kbd">E</span> <span data-l="fr">éclater</span><span data-l="en">explode</span> · <span class="kbd">C</span> <span data-l="fr">coupe</span><span data-l="en">section</span> · <span class="kbd">H</span> <span data-l="fr">hologramme</span><span data-l="en">hologram</span> · <span class="kbd">R</span> <span data-l="fr">tourner</span><span data-l="en">run</span> · <span class="kbd">B</span> <span data-l="fr">repères</span><span data-l="en">balloons</span> · <span class="kbd">I</span> <span data-l="fr">isoler</span><span data-l="en">isolate</span> · <span class="kbd">V</span> <span data-l="fr">vue</span><span data-l="en">view</span> · <span class="kbd">Échap</span></p>
   <p style="margin-top:6px;font-size:.86rem;color:var(--muted)"><span data-l="fr">Cliquez une pièce (ou son nom) pour voir sa fonction, son matériau et son procédé d’obtention. Molette ou pincement pour zoomer, clic droit ou deux doigts pour déplacer. Modèle redessiné d’après les fichiers CATIA du TP, dans l’ordre de l’éclaté linéaire ; formes simplifiées, couleurs pédagogiques (volute mobile en doré).</span><span data-l="en">Click a part (or its name) to see its function, material and manufacturing process. Wheel or pinch to zoom, right-click or two fingers to pan. Model redrawn from the lab’s CATIA files, in the order of the linear exploded view; simplified shapes, teaching colours (orbiting scroll in gold).</span></p>
   <h3 class="sub"><span data-l="fr">Nomenclature et matériaux</span><span data-l="en">Bill of materials</span></h3>
   <div class="bomtools">
@@ -783,7 +768,6 @@ footer .wrap{display:grid;gap:12px}
     <div class="stack">
       <p><span data-l="fr">Le montage part du <b>corps</b>, pièce de référence qui porte toutes les autres. On y monte l’arbre et son roulement, puis le dispositif anti-rotation, la volute mobile, la volute fixe et le couvercle, serrés par les 4 vis M8. L’embrayage se monte en dernier, par l’avant.</span><span data-l="en">Assembly starts from the <b>housing</b>, the reference part that carries all the others. The shaft and its bearing go in first, then the anti-rotation device, the orbiting scroll, the fixed scroll and the rear head, clamped by the 4 M8 bolts. The clutch goes on last, from the front.</span></p>
       <p class="note"><span data-l="fr">À l’étape 12, l’entrefer entre plateau et poulie se règle avec la grande rondelle (cale) avant de serrer l’écrou M8. Ordre à vérifier en démontant en sens inverse pendant le TP.</span><span data-l="en">At step 12 the plate-to-pulley air gap is set with the shim washer before tightening the M8 nut. Check the order by disassembling in reverse during the lab.</span></p>
-      <div style="display:flex;gap:10px;flex-wrap:wrap;font-size:.84rem;color:var(--muted);align-items:center"><span class="chip"><span data-l="fr">pièce</span><span data-l="en">part</span></span><span data-l="fr">pièce ajoutée</span><span data-l="en">part added</span><span class="chip sub"><span data-l="fr">sous-ensemble</span><span data-l="en">sub-assembly</span></span><span data-l="fr">pré-assemblé avant montage</span><span data-l="en">pre-assembled first</span></div>
     </div>
   </div>
 </div></section>
@@ -972,26 +956,9 @@ footer .wrap{display:grid;gap:12px}
   <p style="margin-top:12px;font-size:.88rem;color:var(--muted)"><span data-l="fr">Vidéo générée à partir du même modèle 3D que cette page, sous-titrée en français et en anglais : rôle, vue éclatée, compression dans les spirales, embrayage, avantages. Rendu image par image à 30 i/s, encodé en H.264.</span><span data-l="en">Video rendered from the same 3D model as this page, with French and English captions: role, exploded view, compression in the scrolls, clutch, advantages. Rendered frame by frame at 30 fps, encoded in H.264.</span></p>
 </div></section>
 
-<!-- 12 -->
-<section class="s" id="quiz"><div class="wrap">
-  <div class="sh"><div class="no">13</div><h2><span data-l="fr">Testez-vous avant le QCM</span><span data-l="en">Test yourself before the quiz</span></h2><div class="other"><span data-l="fr">Quiz and glossary</span><span data-l="en">Quiz et lexique</span></div></div>
-  <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:18px"><span class="score" id="qScore">0 / 0</span><button class="btn" type="button" id="qReset"><span data-l="fr">Recommencer</span><span data-l="en">Start again</span></button></div>
-  <div class="quiz" id="qList"></div>
-  <h3 style="margin:44px 0 14px;font-size:1.4rem"><span data-l="fr">Lexique technique FR ⇄ EN</span><span data-l="en">Technical glossary FR ⇄ EN</span></h3>
-  <div class="tablewrap"><table class="lex"><thead><tr><th>Français</th><th>English</th></tr></thead><tbody id="lex"></tbody></table></div>
-</div></section>
 </main>
 
 <footer><div class="wrap">
-  <div class="tablewrap revs"><table>
-    <thead><tr><th><span data-l="fr">Rév.</span><span data-l="en">Rev.</span></th><th><span data-l="fr">Modification</span><span data-l="en">Change</span></th></tr></thead>
-    <tbody>
-      <tr><td class="k">A</td><td><span data-l="fr">Première édition : présentation, fonctionnement, vue éclatée 3D, vidéo</span><span data-l="en">First issue: overview, operation, 3D exploded view, video</span></td></tr>
-      <tr><td class="k">B</td><td><span data-l="fr">Montage animé en 3D, repères, diagramme P‑V, coupe de l’embrayage</span><span data-l="en">3D animated assembly, balloons, P‑V diagram, clutch section</span></td></tr>
-      <tr><td class="k">C</td><td><span data-l="fr">Géométrie cotée, calcul des performances, fiche technique</span><span data-l="en">Dimensioned geometry, performance calculation, data sheet</span></td></tr>
-      <tr><td class="k">D</td><td><span data-l="fr">Refonte futuriste : interface HUD, 3D néon, mode hologramme, télémétrie, nomenclature des matériaux</span><span data-l="en">Futuristic redesign: HUD interface, neon 3D, hologram mode, telemetry, materials list</span></td></tr>
-      <tr><td class="k">E</td><td><span data-l="fr">Figures d’ingénierie : P&amp;ID du circuit, diagramme de Mollier, pieuvre, FAST, schéma cinématique ISO, graphe des liaisons</span><span data-l="en">Engineering figures: circuit P&amp;ID, Mollier chart, octopus diagram, FAST, ISO kinematic diagram, joint graph</span></td></tr>
-    </tbody></table></div>
   <p><b><span data-l="fr">Dossier technique SAÉ 1.1 · Analyse d’un produit grand public · BUT GMP 1</span><span data-l="en">SAÉ 1.1 technical file · Consumer product analysis · BUT GMP year 1</span></b></p>
   <p><span data-l="fr">Sources : sujet de la SAÉ 1.1 et présentation de lancement ; CM en anglais « The functioning of a scroll compressor » et son corrigé ; fichiers CATIA du compresseur (nomenclature et éclaté linéaire) ; photo du compresseur du TP ; bases de données CES Selector et matweb.com. Modèle 3D, animations et vidéo réalisés en code ; formes simplifiées, non à l’échelle exacte.</span><span data-l="en">Sources: SAÉ 1.1 brief and kick-off slides; English lecture “The functioning of a scroll compressor” and its answer key; CATIA files of the compressor (bill of materials and linear exploded view); photo of the lab compressor; CES Selector and matweb.com databases. 3D model, animations and video made in code; simplified shapes, not to exact scale.</span></p>
 </div></footer>
@@ -1828,14 +1795,6 @@ function perfChart(G, n, eta){ const svg = document.getElementById('perfChart'),
   const lx = X(n) > W / 2 ? X(n) - 10 : X(n) + 10, an = X(n) > W / 2 ? 'end' : 'start';
   s += `<text x="${lx}" y="${Y(c.Q) - 10}" text-anchor="${an}" style="fill:var(--lp)">Q = ${fmt(c.Q, 2)} kW</text><text x="${lx}" y="${Y(c.P) - 10}" text-anchor="${an}" style="fill:var(--hp)">P = ${fmt(c.P, 2)} kW</text>`;
   svg.innerHTML = s; }
-function torqueChart(){ const svg = document.getElementById('torqueChart'), W = 520, H = 240, L = 40, R = 16, Tp = 16, B = 36, ym = 3.5;
-  const X = a => L + a / 720 * (W - L - R), Y = y => H - B - y / ym * (H - Tp - B);
-  let s = ''; for (let y = 0; y <= 3; y++) s += `<line x1="${L}" x2="${W - R}" y1="${Y(y)}" y2="${Y(y)}" stroke="var(--line)"/><text x="${L - 8}" y="${Y(y) + 4}" text-anchor="end">${y}</text>`;
-  for (let a = 0; a <= 720; a += 180) s += `<text x="${X(a)}" y="${H - B + 18}" text-anchor="middle">${a}°</text>`;
-  let dp = '', ds = ''; for (let a = 0; a <= 720; a += 4) { const r = a * Math.PI / 180; dp += (a ? 'L' : 'M') + X(a).toFixed(1) + ' ' + Y(Math.PI * Math.max(0, Math.sin(r))).toFixed(1); ds += (a ? 'L' : 'M') + X(a).toFixed(1) + ' ' + Y(1 + 0.05 * Math.sin(2 * r) + 0.02 * Math.sin(4 * r + 1)).toFixed(1); }
-  s += `<path d="${dp}" fill="none" stroke="var(--muted)" stroke-width="2"/><path d="${ds}" fill="none" stroke="var(--accent)" stroke-width="3"/>`;
-  s += `<text x="${X(90)}" y="${Y(Math.PI) - 6}" text-anchor="middle">${LANG === 'fr' ? 'piston' : 'piston'} · ×3,1</text><text x="${X(540)}" y="${Y(1.05) - 10}" text-anchor="middle" style="fill:var(--accent-ink)">scroll · ×1,07</text>`;
-  s += `<text x="${L - 8}" y="${Tp - 4}" text-anchor="end">C/C̄</text>`; svg.innerHTML = s; }
 function drawGeo(){ const svg = document.getElementById('geoSvg'), s = 52, g = SC.geo, wall = SC.wallOutline(500);
   const P = (pts, sx, ox) => 'M' + pts.map(q => ((sx * q[0] + ox) * s).toFixed(1) + ' ' + (-(sx * q[1]) * s).toFixed(1)).join('L') + 'Z';
   // relevé des parois le long de l’axe x positif
@@ -1859,7 +1818,7 @@ function drawGeo(){ const svg = document.getElementById('geoSvg'), s = 52, g = S
   o += `<text x="310" y="310" text-anchor="end" style="font-size:11px;fill:var(--muted)">${LANG === 'fr' ? 'cotes en mm' : 'dimensions in mm'} · θ = 0°</text>`;
   svg.innerHTML = o; }
 [gP, gT, gH, gN, nRpm, tEv, tCd, etaIs].forEach(i => i.addEventListener('input', engAll));
-listeners.push(drawGeo, torqueChart);
+listeners.push(drawGeo);
 function chart(){ const svg = document.getElementById('fChart'), W = 480, H = 280, L = 52, R = 16, Tp = 16, B = 40;
   const xm = 16, ym = Math.ceil(Math.max(...FDATA.map(r => r[1])) * 1.15 / 500) * 500; const X = u => L + u / xm * (W - L - R), Y = f => H - B - f / ym * (H - Tp - B);
   const k = (FDATA[0][1] / FDATA[0][0] ** 2 + FDATA[1][1] / FDATA[1][0] ** 2) / 2;
@@ -1873,27 +1832,6 @@ function chart(){ const svg = document.getElementById('fChart'), W = 480, H = 28
   svg.innerHTML = s; }
 eIds.forEach(i => i.addEventListener('input', calcE)); listeners.push(calcE);
 
-/* ---------- quiz ---------- */
-const Q = [
-  { q: { fr: 'Qui a déposé le premier brevet de compresseur scroll, en 1905 ?', en: 'Who filed the first scroll compressor patent, in 1905?' }, o: [['Léon Creux', 'Léon Creux'], ['Niels Young', 'Niels Young'], ['Sanden', 'Sanden'], ['Hitachi', 'Hitachi']], a: 0 },
-  { q: { fr: 'Pourquoi n’a-t-on pas pu le construire à l’époque ?', en: 'Why could it not be built at the time?' }, o: [['Le fluide R134a n’existait pas', 'R134a did not exist'], ['La fonderie n’était pas assez précise', 'Casting was not precise enough'], ['Il n’y avait pas de voitures', 'There were no cars'], ['Le brevet était interdit', 'The patent was banned']], a: 1 },
-  { q: { fr: 'Quel constructeur a commercialisé le premier compresseur scroll automobile en 1981 ?', en: 'Which manufacturer sold the first automotive scroll compressor in 1981?' }, o: [['Hitachi', 'Hitachi'], ['Danfoss', 'Danfoss'], ['Sanden', 'Sanden'], ['Renault', 'Renault']], a: 2 },
-  { q: { fr: 'Comment se déplace la volute mobile ?', en: 'How does the orbiting scroll move?' }, o: [['Elle tourne sur son axe', 'It spins on its axis'], ['Elle fait des allers-retours', 'It moves up and down'], ['Translation circulaire, sans tourner sur elle-même', 'Circular translation, without spinning'], ['Elle reste fixe', 'It stays still']], a: 2 },
-  { q: { fr: 'À quoi servent les billes entre la volute mobile et le corps ?', en: 'What are the balls between the orbiting scroll and the housing for?' }, o: [['Lubrifier les spirales', 'Lubricate the scrolls'], ['Empêcher la volute mobile de tourner sur elle-même', 'Stop the orbiting scroll from spinning'], ['Refroidir le gaz', 'Cool the gas'], ['Guider la poulie', 'Guide the pulley']], a: 1 },
-  { q: { fr: 'Par où sort le gaz comprimé ?', en: 'Where does the compressed gas leave?' }, o: [['Par la périphérie des spirales', 'At the outside of the spirals'], ['Au centre, par un clapet anti-retour', 'At the centre, through a non-return valve'], ['Par le joint à lèvre', 'Through the lip seal'], ['Par la poulie', 'Through the pulley']], a: 1 },
-  { q: { fr: 'Pourquoi la poulie est-elle débrayable ?', en: 'Why is the pulley disengageable?' }, o: [['Pour arrêter le compresseur sans arrêter le moteur', 'To stop the compressor without stopping the engine'], ['Pour changer de sens de rotation', 'To reverse rotation'], ['Pour démarrer le moteur', 'To start the engine'], ['Pour régler la courroie', 'To tension the belt']], a: 0 },
-  { q: { fr: 'Une pièce a une masse volumique de 2,7 g/cm³. C’est probablement…', en: 'A part has a density of 2.7 g/cm³. It is probably…' }, o: [['de l’acier', 'steel'], ['du cuivre', 'copper'], ['un alliage d’aluminium', 'an aluminium alloy'], ['du laiton', 'brass']], a: 2 },
-  { q: { fr: '“Continuous compression” veut dire…', en: '« Compression continue » means…' }, o: [['un débit régulier, sans pulsations', 'a smooth flow, with no pulses'], ['un compresseur qui ne s’arrête jamais', 'a compressor that never stops'], ['une pression constante partout', 'the same pressure everywhere'], ['un moteur électrique intégré', 'a built-in electric motor']], a: 0 },
-  { q: { fr: 'Le capteur de température (fail-safe temperature sensor) sert à…', en: 'The fail-safe temperature sensor is used to…' }, o: [['afficher la température de l’habitacle', 'show the cabin temperature'], ['couper le compresseur en cas de surchauffe', 'cut the compressor if it overheats'], ['régler l’entrefer', 'set the air gap'], ['mesurer la pression', 'measure pressure']], a: 1 }
-];
-let answers = {};
-function renderQuiz(){ const li = LANG === 'fr' ? 0 : 1; document.getElementById('qList').innerHTML = Q.map((x, i) => `<div class="card q"><span class="qn">Q${i + 1}</span><p>${T(x.q)}</p><div class="opts">${x.o.map((o, j) => { const a = answers[i]; const cls = a === undefined ? '' : j === x.a ? 'good' : j === a ? 'wrong' : ''; return `<button type="button" data-q="${i}" data-o="${j}" class="${cls}" ${a !== undefined ? 'disabled' : ''}>${o[li]}</button>`; }).join('')}</div></div>`).join('');
-  document.querySelectorAll('#qList button').forEach(b => b.addEventListener('click', () => { answers[+b.dataset.q] = +b.dataset.o; renderQuiz(); }));
-  const n = Object.keys(answers).length, ok = Object.entries(answers).filter(([i, a]) => Q[i].a === a).length; document.getElementById('qScore').textContent = `${ok} / ${n}` + (n === Q.length ? (LANG === 'fr' ? ' · terminé' : ' · done') : ''); }
-document.getElementById('qReset').addEventListener('click', () => { answers = {}; renderQuiz(); });
-listeners.push(renderQuiz);
-const LEX = [['Compresseur à spirales','Scroll (spiral) compressor'],['Volute fixe','Fixed (stationary) scroll'],['Volute mobile','Orbiting scroll'],['Chambre de compression','Compression chamber'],['Chambre d’aspiration','Suction chamber'],['Orifice d’aspiration','Suction port'],['Orifice de refoulement','Discharge port'],['Clapet anti-retour','Non-return valve'],['Capteur de température','Fail-safe temperature sensor'],['Translation circulaire','Circular translation'],['Fluide frigorigène','Refrigerant'],['Condenseur / évaporateur','Condenser / evaporator'],['Détendeur','Expansion valve'],['Poulie à gorges','Grooved pulley'],['Embrayage électromagnétique','Electromagnetic clutch'],['Bobine','Coil'],['Entrefer','Air gap'],['Roulement','Bearing'],['Joint torique','O-ring'],['Joint à lèvre','Lip seal'],['Arbre excentrique','Eccentric shaft'],['Contrepoids','Counterweight'],['Circlips','Circlip (retaining ring)'],['Vis / écrou / rondelle','Screw / nut / washer'],['Moulage sous pression','Die casting'],['Usinage','Machining'],['Masse volumique','Density'],['Couple','Torque'],['Rendement','Efficiency'],['Vue éclatée','Exploded view']];
-document.getElementById('lex').innerHTML = LEX.map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('');
 
 /* ---------- figures d'ingénierie (P&ID, Mollier, pieuvre, FAST, cinématique, graphe) ---------- */
 const XE = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');

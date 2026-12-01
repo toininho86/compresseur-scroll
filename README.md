@@ -18,7 +18,6 @@ Bilingual (FR / EN) technical file on an automotive A/C scroll compressor — SA
 | 08–10 | Choix techniques, matériaux (calcul de masse volumique), électroaimant | Design choices, materials (density calculator), electromagnet |
 | 11 | Fiche technique calculée en direct, coefficient de sécurité de l'embrayage | Live-computed data sheet, clutch safety factor |
 | 12 | Vidéo de présentation (72 s, sous-titres FR + EN) | Presentation video (72 s, FR + EN captions) |
-| 13 | Quiz et lexique FR ⇄ EN | Quiz and FR ⇄ EN glossary |
 
 ## Fichiers · Files
 
